@@ -43,8 +43,8 @@ Build system: **CMake**<br>
 
 **1. Clone o repositório:**
 ```bash
-git clone https://github.com/luizfaria1989/G5_Busca_EDA2-2026.1.git
-cd G5_Busca_EDA2-2026.1
+git clone https://github.com/luizfaria1989/plate-search.git
+cd plate-search
 ```
 
 **2. Crie a pasta de build e configure:**
