@@ -6,6 +6,12 @@ Busca de veículos por placa combinando **Tabela Hash** com redimensionamento au
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 [![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/zzuJoWIiFSc)
 
+## Destaques
+
+- **O(1) no caso médio:** a tabela mantém o fator de carga abaixo de 0,75, então cada bucket guarda, em média, menos de um veículo.
+- **Redimensionamento automático** para o primeiro primo a partir do dobro da capacidade, com inserção em O(1) amortizado.
+- **Duas estruturas combinadas:** a tabela hash encontra o bucket, e a árvore binária de busca mantém as placas em ordem dentro dele.
+
 ## Sobre
 
 O projeto implementa um sistema eficiente de busca de veículos por placa, combinando duas estruturas de dados: **Tabela Hash** e **Árvore Binária de Busca**.
